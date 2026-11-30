@@ -96,7 +96,7 @@ async function tanyaPlat(pertanyaan: string, idSendiri: number, platLama?: strin
   while (true) { // ulangi sampai valid
     const plat: string = (await tanya(pertanyaan)).trim().toUpperCase(); // plat selalu huruf besar
     if (plat === "" && platLama !== undefined) return platLama; // mode edit: lewati
-    if (plat === "") console.log("Plat tidak boleh kosong!"); // plat kosong ditolak
+    if (plat === "") console.log("Plat tidak boleh kosong!"); // menolak plat kosong
     else if (daftarParkir.some((k) => k.plat === plat && k.id !== idSendiri)) console.log("Plat sudah terdaftar di area parkir!"); // plat ganda ditolak
     else return plat; // plat valid
   }
