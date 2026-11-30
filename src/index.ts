@@ -123,7 +123,7 @@ async function tanyaJenis(): Promise<number> {
   return (await tanyaAngka("Pilihan kendaraan (1-3): ", 1, 3)) as number; // pilihan sudah pasti valid
 }
 
-// Mencetak daftar kendaraan dalam bentuk tabel rapi
+// Cetak daftar kendaraan dalam bentuk tabel rapi
 function cetakTabel(data: Kendaraan[]): void {
   const garis: string = "=".repeat(62); // garis pemisah
   console.log("\n" + garis); // garis atas
