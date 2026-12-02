@@ -18,8 +18,8 @@ A TypeScript console application for managing parking vehicle data (create, read
 
 | Member | Features / Code Sections | Main Pull Request |
 |---|---|---|
-| Amanda Patricia | Repository setup & README; BAGIAN 4 (display & lookup helper functions); BAGIAN 6: Read (all data + detail by ID), Delete (Y/N confirmation), Transaction History; Main Menu Flowchart (Chapter II); Report Cover & Screenshots | [Amanda's Pull Request](https://github.com/amandaP-93/parkir-console-ts/pull/2) |
-| M. Fadhol Latiful Mutaqin | Proposal; BAGIAN 1-3 (imports, constants, data types, seed data, input & validation functions); BAGIAN 5 (duration, fee calculation, payment); BAGIAN 6: Create, Update, Search, Vehicle Exit & Payment; BAGIAN 7 (main menu loop); Computational Thinking (Chapter I) | [Fadhol's Pull Request](https://github.com/amandaP-93/parkir-console-ts/pull/NUMBER) |
+| Amanda Patricia | Repository setup & README; BAGIAN 4 (display & lookup helper functions); BAGIAN 6: Read (all data + detail by ID), Delete (Y/N confirmation), Transaction History; Main Menu Flowchart (Chapter II); Report Cover & Screenshots | [PR #1](https://github.com/amandaP-93/parkir-console-ts/pull/1)<br>[PR #2](https://github.com/amandaP-93/parkir-console-ts/pull/2)<br>[PR #3](https://github.com/amandaP-93/parkir-console-ts/pull/3) |
+| M. Fadhol Latiful Mutaqin | Proposal; BAGIAN 1-3 (imports, constants, data types, seed data, input & validation functions); BAGIAN 5 (duration, fee calculation, payment); BAGIAN 6: Create, Update, Search, Vehicle Exit & Payment; BAGIAN 7 (main menu loop); Computational Thinking (Chapter I) | [PR #1](https://github.com/amandaP-93/parkir-console-ts/pull/1) |
 
 ## Features
 
@@ -27,4 +27,7 @@ A TypeScript console application for managing parking vehicle data (create, read
 |---|---|
 | Main menu (loop until exit, invalid input handled) | Done (Progress 2) |
 | Create + input validation (empty, invalid number, duplicate plate) | Done (Progress 3) |
-|
+| Read (display all data neatly & single record detail by ID) | Done (Progress 4) |
+| Update (edit existing vehicle data) | Planned |
+| Delete (remove record with Y/N confirmation) | Planned |
+| Search & Vehicle Exit / Payment | Planned |
