@@ -96,7 +96,7 @@ async function tanyaPlat(pertanyaan: string, idSendiri: number, platLama?: strin
   while (true) { // ulangi sampai valid
     const plat: string = (await tanya(pertanyaan)).trim().toUpperCase(); // plat selalu huruf besar
     if (plat === "" && platLama !== undefined) return platLama; // mode edit: lewati
-    if (plat === "") console.log("Plat tidak boleh kosong!"); // plat kosong ditolak
+    if (plat === "") console.log("Plat tidak boleh kosong!"); // menolak plat kosong
     else if (daftarParkir.some((k) => k.plat === plat && k.id !== idSendiri)) console.log("Plat sudah terdaftar di area parkir!"); // plat ganda ditolak
     else return plat; // plat valid
   }
@@ -123,7 +123,7 @@ async function tanyaJenis(): Promise<number> {
   return (await tanyaAngka("Pilihan kendaraan (1-3): ", 1, 3)) as number; // pilihan sudah pasti valid
 }
 
-// Mencetak daftar kendaraan dalam bentuk tabel rapi
+// Cetak daftar kendaraan dalam bentuk tabel rapi
 function cetakTabel(data: Kendaraan[]): void {
   const garis: string = "=".repeat(62); // garis pemisah
   console.log("\n" + garis); // garis atas
@@ -151,7 +151,7 @@ async function pilihKendaraanById(): Promise<Kendaraan | undefined> {
     console.log("Belum ada kendaraan yang parkir.");
     return undefined;
   }
-  cetakTabel(daftarParkir); // tampilkan semua data agar user tahu ID yang ada
+  cetakTabel(daftarParkir); // menampilkan semua data agar user tahu ID yang ada
   const id = (await tanyaAngka("Masukkan ID kendaraan: ", 1, 999999)) as number; // minta ID
   const k: Kendaraan | undefined = daftarParkir.find((item) => item.id === id); // cari data yang cocok
   if (k === undefined) console.log(`Kendaraan dengan ID ${id} tidak ditemukan!`); // pesan kalau tidak ada
