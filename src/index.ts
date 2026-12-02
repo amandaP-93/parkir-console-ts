@@ -151,7 +151,7 @@ async function pilihKendaraanById(): Promise<Kendaraan | undefined> {
     console.log("Belum ada kendaraan yang parkir.");
     return undefined;
   }
-  cetakTabel(daftarParkir); // tampilkan semua data agar user tahu ID yang ada
+  cetakTabel(daftarParkir); // menampilkan semua data agar user tahu ID yang ada
   const id = (await tanyaAngka("Masukkan ID kendaraan: ", 1, 999999)) as number; // minta ID
   const k: Kendaraan | undefined = daftarParkir.find((item) => item.id === id); // cari data yang cocok
   if (k === undefined) console.log(`Kendaraan dengan ID ${id} tidak ditemukan!`); // pesan kalau tidak ada
